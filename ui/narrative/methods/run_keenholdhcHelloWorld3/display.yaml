@@ -1,0 +1,36 @@
+#
+# define display information
+#
+name: Helloworld3
+
+tooltip: |
+    This app is just a test to better understand the SDK dev side of Kbase. 
+
+screenshots: []
+
+icon: icon.png
+
+#
+# define a set of similar apps that might be useful to the user
+#
+suggestions:
+    apps:
+        related:
+            []
+        next:
+            []
+
+#
+# Configure the display and description of parameters
+#
+parameters :
+    parameter_1 :
+        ui-name : |
+            Test
+        short-hint : |
+            Enter your name. 
+        long-hint  : |
+            A name must be entered and the application wil output "Hello, ______!"
+
+description : |
+        <p>This is a simple method designed to illustrate the KBase SDK.</p>
